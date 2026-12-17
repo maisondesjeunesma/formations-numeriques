@@ -30,3 +30,12 @@ Page officielle des formations numériques de la Maison des Jeunes El Kasbah Tam
 Pour participer aux formations numériques, utilisez la page d’inscription électronique du site officiel :
 
 [Inscription électronique](https://www.maisondesjeunes.ma/p/blog-page_802.html)
+
+
+## Nouveau guide : l'identifiant numérique civil et social (IDCS)
+
+Beaucoup de citoyens confondent trois démarches différentes : télécharger une copie de leur identifiant numérique civil et social quand ils connaissent déjà le numéro, le récupérer quand ils l'ont oublié, et suivre leur demande quand l'identifiant n'est pas encore émis. Chaque situation a son service officiel, et il n'est pas nécessaire de déposer une nouvelle demande d'inscription simplement parce qu'un numéro ou un téléphone a été perdu.
+
+Notre guide explique, étape par étape, comment choisir le bon service, quels numéros ne pas confondre (identifiant, numéro de dépôt, numéro de carte nationale, indice du ménage) et pourquoi le code d'accès reçu par SMS ou par e-mail ne doit jamais être partagé avec qui que ce soit.
+
+Lire le guide complet : https://www.maisondesjeunes.ma/2026/12/idcs-maroc-telechargement-recuperation.html
