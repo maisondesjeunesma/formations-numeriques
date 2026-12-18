@@ -39,3 +39,8 @@ Beaucoup de citoyens confondent trois démarches différentes : télécharger un
 Notre guide explique, étape par étape, comment choisir le bon service, quels numéros ne pas confondre (identifiant, numéro de dépôt, numéro de carte nationale, indice du ménage) et pourquoi le code d'accès reçu par SMS ou par e-mail ne doit jamais être partagé avec qui que ce soit.
 
 Lire le guide complet : https://www.maisondesjeunes.ma/2026/12/idcs-maroc-telechargement-recuperation.html
+
+
+## السلامة الرقمية للشباب
+تدريب السلامة الرقمية بدار الشباب القصبة تامسنا يساعد الشباب على حماية حساباتهم وبياناتهم: كلمات سر قوية ومختلفة لكل حساب، التحقق بخطوتين، الحذر من روابط التصيد والرسائل المجهولة، وضبط خصوصية المنصات الاجتماعية. يضم التدريب ستة محاور واختبارا من 20 سؤالا، وعتبة النجاح 80 من 100.
+التفاصيل والاختبار: https://www.maisondesjeunes.ma/p/blog-page_603.html
