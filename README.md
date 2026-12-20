@@ -66,3 +66,26 @@ Lire le guide complet : https://www.maisondesjeunes.ma/2026/12/idcs-maroc-telech
 ابدأ بالسلامة الرقمية لتأمين حساباتك، ثم ابنِ أساسا متينا في الإعلاميات والمكتبيات، وبعد ذلك انتقل إلى التسويق الرقمي إذا كان هدفك نشر محتوى أو التعريف بنشاط. ويمكن تعديل هذا الترتيب بحسب هدفك: فمن يحتاج فورا إلى إعداد وثائق يبدأ بالمكتبيات، ومن يستعد لإطلاق محتوى يركز على التسويق بعد تأمين حساباته.
 
 للاطلاع على صفحة التكوينات الرقمية بدار الشباب القصبة تامسنا، زر [صفحة التكوينات الرقمية](https://www.maisondesjeunes.ma/p/blog-page_209.html). التسجيل مفتوح في حدود المقاعد المتوفرة.
+
+
+## Clubs de jeunes à Tamesna : comment choisir un club adapté à son intérêt et y rester ?
+
+Choisir un club ne consiste pas seulement à suivre un ami ou à prendre la première activité venue. À la Maison des Jeunes El Kasbah Tamesna, la page officielle distingue les associations et organismes admis et trois clubs thématiques : informatique, langues, soutien scolaire et jeux numériques ; santé, environnement et femme ; théâtre, musique, dessin et ateliers éducatifs. Cette liste aide à partir de son intérêt réel plutôt que d’une impression passagère.
+
+### 1. Partir de ce que l’on aime vraiment
+
+- **Créer, apprendre et utiliser le numérique :** le club d’informatique, de langues, de soutien scolaire et de jeux numériques convient à celles et ceux qui veulent progresser à l’école, pratiquer une langue ou découvrir des usages numériques.
+- **Prendre soin de soi, des autres et de son cadre de vie :** le club de santé, d’environnement et de la femme peut intéresser les jeunes sensibles à la prévention, à la nature et aux questions qui concernent les femmes et la vie collective.
+- **S’exprimer et fabriquer :** le club de théâtre, de musique, de dessin et d’ateliers éducatifs s’adresse aux jeunes attirés par la scène, les sons, l’image ou les activités manuelles et créatives.
+
+### 2. Se poser les bonnes questions avant de s’engager
+
+Avant de choisir définitivement, demandez-vous : quelle activité ai-je envie de retrouver chaque semaine ? Est-ce que je préfère apprendre seul, créer en groupe, bouger, aider les autres ou présenter un travail devant un public ? Quel objectif simple puis-je me fixer pour le premier mois : terminer un petit projet, améliorer une matière, apprendre une technique ou participer à une activité collective ?
+
+Renseignez-vous aussi, auprès de la Maison des Jeunes à Tamesna, sur les modalités pratiques du club qui vous intéresse avant de vous engager. Mieux vaut poser ces questions dès le départ que découvrir ensuite que l’activité ne correspond pas à votre emploi du temps ou à vos attentes.
+
+### 3. Rester régulier pour progresser
+
+La continuité fait la différence : venez avec un objectif, notez ce que vous apprenez, terminez les petites tâches commencées et demandez un retour lorsque vous bloquez. Si l’intérêt baisse, distinguez une difficulté passagère d’un vrai mauvais choix : parlez-en, ajustez votre objectif, puis décidez en connaissance de cause. Un bon club est celui où l’on apprend, où l’on se sent respecté et où l’on a envie de revenir.
+
+Pour consulter la liste officielle des clubs et associations de la Maison des Jeunes El Kasbah Tamesna, voir [la page des clubs et associations](https://www.maisondesjeunes.ma/p/blog-page_112.html).
