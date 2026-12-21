@@ -89,3 +89,16 @@ Renseignez-vous aussi, auprès de la Maison des Jeunes à Tamesna, sur les modal
 La continuité fait la différence : venez avec un objectif, notez ce que vous apprenez, terminez les petites tâches commencées et demandez un retour lorsque vous bloquez. Si l’intérêt baisse, distinguez une difficulté passagère d’un vrai mauvais choix : parlez-en, ajustez votre objectif, puis décidez en connaissance de cause. Un bon club est celui où l’on apprend, où l’on se sent respecté et où l’on a envie de revenir.
 
 Pour consulter la liste officielle des clubs et associations de la Maison des Jeunes El Kasbah Tamesna, voir [la page des clubs et associations](https://www.maisondesjeunes.ma/p/blog-page_112.html).
+
+
+## دليل أمو تضامن: شروط الاستفادة وعلاقتها بمؤشر السجل الاجتماعي الموحد
+
+يخلط كثير من الأسر بين التسجيل في السجل الاجتماعي الموحد والقبول في أمو تضامن، مع أن التسجيل وحده لا يثبت الاستفادة. ففي المسار العادي، يشترط أن يكون الشخص مقيدا في السجل الاجتماعي الموحد، وأن تستوفي أسرته المعيار الاجتماعي، وألا يخضع لتأمين إجباري أساسي آخر، سواء بصفته مؤمنا أو من ذوي الحقوق.
+
+- **عتبة المؤشر:** يجب ألا يتجاوز مؤشر الأسرة **9,3264284**. وإذا ساوى المؤشر العتبة تماما، فهو مستوف لها من حيث المؤشر؛ لذلك تقارن القيمة الكاملة الواردة في إشعار الأسرة دون تقريب.
+- **معنى المؤشر:** المؤشر ليس مبلغا ماليا ولا تعويضا صحيا ولا قبولا تلقائيا في أي برنامج، بل تستعمله البرامج وفق عتبات مختلفة.
+- **المسار الصحيح:** يحصل كل فرد أولا على معرفه الرقمي عبر السجل الوطني للسكان، ثم تقيد الأسرة في السجل الاجتماعي الموحد وتتوصل بمؤشرها، وبعد ذلك يقدم طلب مستقل للاستفادة من أمو تضامن.
+- **التحقق قبل الطلب:** راجع وضعية كل فرد، بما في ذلك إمكانية التغطية عن طريق الزوج أو أحد الوالدين، لأن وجود تأمين إجباري آخر قد يؤثر في الاستفادة.
+- **إثبات القبول:** لا يثبت القبول بمجرد التسجيل، بل بصدور قرار الاستفادة وظهور التغطية؛ لذلك ينبغي تتبع الطلب حتى تتضح نتيجته.
+
+للاطلاع على الشرح المفصل للشروط والتسجيل وتتبع الطلب والتعويض، راجع [دليل أمو تضامن بالمغرب: الشروط والتسجيل وتتبع الطلب والتعويض](https://www.maisondesjeunes.ma/2026/12/amo-tadamon-conditions-indice-rsu.html).
