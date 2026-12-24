@@ -118,3 +118,17 @@ Pour consulter la liste officielle des clubs et associations de la Maison des Je
 - احفظ عملك باستمرار، واحتفظ بنسخة احتياطية من الملفات المهمة، وراجع ما أنجزته لتصحيح الأخطاء بهدوء.
 
 التسجيل مفتوح في حدود المقاعد المتوفرة. للاطلاع على تفاصيل تكوين الإعلاميات في تامسنا والوثائق المطلوبة للتسجيل، زر [صفحة تكوين الإعلاميات بدار الشباب القصبة تامسنا](https://www.maisondesjeunes.ma/p/blog-page_363.html).
+
+## Sécurité numérique des jeunes : de bonnes habitudes pour protéger ses comptes
+
+Un mot de passe est la clé d’un compte : s’il est volé, le compte peut l’être aussi. Pour limiter ce risque au quotidien :
+
+- **Choisissez un mot de passe long** : 15 caractères ou plus, par exemple une phrase de passe formée de trois mots sans lien entre eux, connus de vous seul, avec un chiffre.
+- **Utilisez un mot de passe différent pour chaque compte**, afin qu’une fuite sur un service n’ouvre pas tous vos autres comptes.
+- **Ne partagez jamais votre mot de passe**, même avec des amis proches, et ne donnez à personne un code de vérification reçu à l’improviste.
+- **Utilisez un gestionnaire de mots de passe** pour générer et conserver des mots de passe solides ; vous n’aurez alors qu’un mot de passe principal à retenir.
+- **Activez la vérification en deux étapes** sur vos comptes importants, en commençant par la messagerie électronique.
+- **Ne changez pas votre mot de passe selon un calendrier fixe** : changez-le immédiatement si vous soupçonnez une fuite ou une compromission du compte.
+- **Face à un lien suspect, ne cliquez pas** : ouvrez vous-même le site officiel depuis la barre d’adresse. Si vous avez saisi votre mot de passe sur une fausse page, changez-le aussitôt sur le site réel, conservez les preuves et signalez le problème.
+
+Ces habitudes sont présentées dans la [formation gratuite en ligne sur la sécurité numérique de la Maison des Jeunes El Kasbah Tamesna](https://www.maisondesjeunes.ma/p/blog-page_603.html), qui explique aussi comment protéger ses données et ses appareils sur Internet.
