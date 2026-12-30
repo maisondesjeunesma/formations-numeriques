@@ -177,3 +177,15 @@ Ces habitudes sont présentées dans la [formation gratuite en ligne sur la séc
 قبل طلب أي دعم، احترم هذا الترتيب: أولا، يحصل كل فرد في الأسرة، بمن فيهم الأطفال، على معرف رقمي في السجل الوطني للسكان. ثانيا، تسجّل الأسرة في السجل الاجتماعي الموحد لمعرفة مؤشرها. ثالثا، عند استيفاء شروط البرنامج المعني، يقدَّم طلب مستقل لذلك البرنامج؛ فالتسجيل وحده لا يضمن الاستفادة. هذا التوضيح يهم أيضا أسر تامسنا حتى لا تختلط عليها المراحل.
 
 الشرح الكامل: https://www.maisondesjeunes.ma/2026/12/registre-social-unifie-maroc.html
+
+
+## Après le dépôt d’une demande d’aide sociale directe au Maroc
+
+À Tamesna, après le dépôt de la demande, gardez ces repères documentés :
+
+- **Conservez le récépissé de dépôt** de la demande.
+- **Délai de traitement :** le traitement d’un dossier complet prend 30 jours en moyenne selon l’Agence ; le communiqué du Chef du gouvernement indique «لا يتعدى 30 يوما».
+- **En cas de refus :** la réclamation doit être présentée dans les 15 jours suivant la notification du refus, et la décision sur cette réclamation intervient dans les 30 jours suivant le récépissé de la réclamation.
+- **Suivi dans l’espace privé :** cette fonction n’est pas confirmée officiellement ; elle ne doit donc pas être présentée comme une fonction confirmée.
+
+Guide complet : https://www.maisondesjeunes.ma/2026/12/tatabbu-talab-adaam-ijtimaai-mubachir.html
