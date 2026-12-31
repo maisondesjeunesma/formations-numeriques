@@ -189,3 +189,15 @@ Ces habitudes sont présentées dans la [formation gratuite en ligne sur la séc
 - **Suivi dans l’espace privé :** cette fonction n’est pas confirmée officiellement ; elle ne doit donc pas être présentée comme une fonction confirmée.
 
 Guide complet : https://www.maisondesjeunes.ma/2026/12/tatabbu-talab-adaam-ijtimaai-mubachir.html
+
+## Le numérique pour les associations et les clubs de Tamesna : organiser, archiver, rendre compte
+
+Pour une association ou un club de Tamesna, le numérique n’est pas seulement une vitrine : c’est un outil de gestion. La formation en gestion associative présentée par la Maison des Jeunes El Kasbah Tamesna s’organise en trois axes complémentaires.
+
+- **Gérer** : cadre juridique et organisationnel, documents administratifs, réunions et procès-verbaux, programme annuel, plan d’action et indicateurs de suivi.
+- **Numériser** : outils de gestion de projet, de suivi financier, de collaboration et de communication, archivage des documents et protection des données personnelles.
+- **Rendre compte** : transparence administrative et financière, participation des membres, efficacité, redevabilité, durabilité et équité dans le choix des bénéficiaires.
+
+Une habitude simple suffit pour commencer : classer chaque document dans un dossier daté (réunions, finances, activités, partenaires), garder une copie de sauvegarde et publier un compte rendu court après chaque activité. L’archivage régulier rend la mémoire du club accessible aux nouveaux membres et facilite la préparation des rapports.
+
+Présentation complète de la formation : [Gestion associative à Tamesna — associations et clubs](https://www.maisondesjeunes.ma/2026/12/blog-post_779.html)
