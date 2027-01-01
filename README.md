@@ -201,3 +201,16 @@ Pour une association ou un club de Tamesna, le numérique n’est pas seulement 
 Une habitude simple suffit pour commencer : classer chaque document dans un dossier daté (réunions, finances, activités, partenaires), garder une copie de sauvegarde et publier un compte rendu court après chaque activité. L’archivage régulier rend la mémoire du club accessible aux nouveaux membres et facilite la préparation des rapports.
 
 Présentation complète de la formation : [Gestion associative à Tamesna — associations et clubs](https://www.maisondesjeunes.ma/2026/12/blog-post_779.html)
+
+
+## التسويق الرقمي والتجارة الإلكترونية في تامسنا
+
+تقدّم دار الشباب القصبة تامسنا تكوينا في التسويق الرقمي والتجارة الإلكترونية لمدة أربعة أشهر، بحصة واحدة أسبوعيا مدتها ساعتان لكل فوج، وبتأطير أستاذ ذي خبرة.
+
+- فوج الأربعاء: 18:00–20:00
+- فوج السبت: 18:00–20:00
+- فوج الأحد: 12:00–14:00
+
+التسجيل مفتوح في حدود المقاعد المتوفرة.
+
+التفاصيل: https://www.maisondesjeunes.ma/p/blog-page_803.html
